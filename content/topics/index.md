@@ -41,6 +41,7 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 压测与可观测性
 
+- [SGLang 压测：128 条请求全超时，服务端为什么仍记了 128 条完成？]({{< relref "posts/sglang-client-timeout-counters/index.md" >}})
 - [SGLang 流式推理实测：首段不到 1 秒，为什么第二段等了 32 秒？]({{< relref "posts/sglang-stream-first-gap/index.md" >}})
 - [客户端并发从 1 提到 4，首 Token 等待为何从 1.3 秒升至 31.6 秒？]({{< relref "posts/evalscope-single-slot-concurrency/index.md" >}})
 - [128 个请求同时发出，为什么服务端平均只运行 38 个？]({{< relref "posts/sglang-queue-counter-sampling/index.md" >}})
