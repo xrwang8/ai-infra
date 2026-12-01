@@ -21,6 +21,7 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [HAMi 实测：8 张 H100 都空着，为什么还报显存不足？]({{< relref "posts/hami-stale-gpu-allocation/index.md" >}})
 - [Qwen3.5 的 24 层 Gated DeltaNet，为什么核心只占约 2.2% 的 Kernel 时间？]({{< relref "posts/qwen35-gated-deltanet-prefill/index.md" >}})
 - [HAMi vNPU 性能实测：从原生独占到双 Pod 共卡，性能差在哪里？]({{< relref "posts/hami-vnpu-performance/index.md" >}})
 - [明明没禁用，vLLM 为什么还是关闭了 Custom AllReduce？]({{< relref "posts/vllm-custom-allreduce-selection/index.md" >}})
