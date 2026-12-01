@@ -29,6 +29,7 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [32K 输入原样重放，SGLang 为什么还要算最后 256 个 Token？]({{< relref "posts/sglang-prefix-last-page/index.md" >}})
 - [TP 从 4 加到 8，KV 显存为什么可能不再减半？]({{< relref "posts/vllm-tp-kv-head-replication/index.md" >}})
 - [都是 10.8 GiB，vLLM 的 KV Cache 容量为什么多了近 20 万 Token？]({{< relref "posts/vllm-kv-capacity-denominator/index.md" >}})
 - [同样共享 4K 前缀，为什么 vLLM 一次命中 3,696 Token，另一次命中 0？]({{< relref "posts/vllm-prefix-checkpoint-history/index.md" >}})
