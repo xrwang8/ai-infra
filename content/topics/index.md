@@ -43,6 +43,7 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 压测与可观测性
 
+- [SGLang 流式推理实测：TPOT P95 只有 15 毫秒，为什么两段输出能隔 263 毫秒？]({{< relref "posts/sglang-sse-verify-boundaries/index.md" >}})
 - [SGLang Goodput 实测：总吞吐涨了 18%，达标输出为何从 523 掉到 30 Token/s？]({{< relref "posts/sglang-joint-slo-goodput/index.md" >}})
 - [SGLang 压测：128 条请求全超时，服务端为什么仍记了 128 条完成？]({{< relref "posts/sglang-client-timeout-counters/index.md" >}})
 - [SGLang 流式推理实测：首段不到 1 秒，为什么第二段等了 32 秒？]({{< relref "posts/sglang-stream-first-gap/index.md" >}})

@@ -136,3 +136,5 @@ def stream_gaps(chunk_times):
 3. [SGLang v0.5.20，scheduler 选择 Prefill 或 Decode](https://github.com/sgl-project/sglang/blob/v0.5.20/python/sglang/srt/managers/scheduler.py#L3650-L3681)
 4. [SGLang v0.5.20，混合 Prefill 分支的条件](https://github.com/sgl-project/sglang/blob/v0.5.20/python/sglang/srt/managers/scheduler.py#L4038-L4053)
 5. 三轮历史正式压测的客户端 SQLite、同轮监控采样和运行配置，本文所列观测均由保存记录离线复算。
+
+另一次八卡 H100 测试开启了 DSpark，通过累计 Token 与事件时间解释了为什么请求级 TPOT 和单次交付等待可以有很大的数值差异。[TPOT P95 只有 15 毫秒，为什么两段输出能隔 263 毫秒？]({{< relref "posts/sglang-sse-verify-boundaries/index.md" >}})
