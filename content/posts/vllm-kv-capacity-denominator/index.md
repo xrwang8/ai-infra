@@ -81,3 +81,5 @@ R(L) = ⌈L / 528⌉ + 6
 - [vLLM v0.33.0：全注意力与 Mamba 状态规格的容量计算](https://github.com/vllm-project/vllm/blob/v0.33.0/vllm/v1/kv_cache_interface.py)
 - [vLLM v0.33.0：混合模型缓存分组和块布局](https://github.com/vllm-project/vllm/blob/v0.33.0/vllm/v1/core/kv_cache_planning.py)
 - [vLLM v0.33.0：Qwen3.5 模型执行实现](https://github.com/vllm-project/vllm/blob/v0.33.0/vllm/model_executor/models/qwen3_5.py)
+
+本文从已经算出的 10.8 GiB 开始推导容量。预算还没算出时，可以先看设备空闲量、分配器预留和模型开销的关系。[昇腾 NPU 两次空闲显存一样，vLLM 怎么算 KV Cache 预算？]({{< relref "posts/ascend-equal-free-memory/index.md" >}})

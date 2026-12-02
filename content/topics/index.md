@@ -30,6 +30,7 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [昇腾 NPU 两次空闲显存一样，vLLM 怎么算 KV Cache 预算？]({{< relref "posts/ascend-equal-free-memory/index.md" >}})
 - [32K 输入原样重放，SGLang 为什么还要算最后 256 个 Token？]({{< relref "posts/sglang-prefix-last-page/index.md" >}})
 - [TP 从 4 加到 8，KV 显存为什么可能不再减半？]({{< relref "posts/vllm-tp-kv-head-replication/index.md" >}})
 - [都是 10.8 GiB，vLLM 的 KV Cache 容量为什么多了近 20 万 Token？]({{< relref "posts/vllm-kv-capacity-denominator/index.md" >}})
