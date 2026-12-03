@@ -71,3 +71,5 @@ ENTRYPOINT ["/healthd"]
 目标是把全部运行依赖说清楚。开发环境可以保留一个调试阶段，生产阶段按交付约定构建。对推理引擎一类依赖众多的服务，宁可先核对本地与目标设备的库版本和驱动兼容，再砍工具或系统文件。测收益时分别记录制品尺寸、节点传输及解包、应用实际启动时间。尺寸变化不能替代业务就绪验证。 [Docker 构建最佳实践](https://docs.docker.com/build/building/best-practices/)
 
 [Docker 工程笔记专题]({{< relref "docker-field-notes/index.md" >}})
+
+推理镜像也可能把已经卸载的 Python 依赖留在最终文件系统。可以从实际启动进程的导入结果验证产物。[Triton 已经卸载，vLLM-Ascend 310P 为什么还在启动时报错？]({{< relref "posts/ascend-310p-triton-namespace/index.md" >}})
