@@ -87,3 +87,5 @@ Rank 3 最早启动，Rank 4 在 **867 µs** 后启动，八个 Rank 的完成�
 本次共有 **684 条无采集请求**和 **170 条采集伴随请求**，都达到了指定输入和输出长度。时间线由已有 PyTorch Profiler 原始事件绘制，硬件指标取自四个 Nsight Systems 设备级采样窗口。测试使用同机直连 SGLang 的 native API 和固定长度合成输入，期间有背景业务流量。网关容量、真实 Agent 的缓存命中和 SLO 下的吞吐，需要各自的业务负载来回答。
 
 参考实现与指标定义见 [SGLang v0.5.22 Benchmark 与 Profiling 文档](https://github.com/sgl-project/sglang/blob/v0.5.22/docs/docs/developer_guide/benchmark_and_profiling.mdx)、[PyTorch Profiler API](https://docs.pytorch.org/docs/stable/profiler.html)、[NVIDIA Nsight Systems GPU Metrics](https://docs.nvidia.com/nsight-systems/UserGuide/index.html#gpu-metrics) 和 [NCCL AllReduce 定义](https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html#allreduce)。
+
+对同一套服务的另一轮并发 8 采样，可以把八卡放回共同时间轴，找出请求仍在途时的设备低活跃段。[8 张 H100 平均活跃 78.6%，为什么还会一起低活跃 718 毫秒？]({{< relref "posts/h100-joint-gpu-activity/index.md" >}})
