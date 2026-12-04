@@ -211,3 +211,5 @@ partial_y = (torch.nn.functional.silu(gate) * up) @ local_down.T
 - [相同版本：MergedColumnParallelLinear 与 RowParallelLinear](https://github.com/vllm-project/vllm/blob/4ba787ec9959e566d3b587a796dff07673324da5/vllm/model_executor/layers/linear.py)
 - [相同版本：参数对象的列分片与行分片](https://github.com/vllm-project/vllm/blob/4ba787ec9959e566d3b587a796dff07673324da5/vllm/model_executor/parameter.py)
 - [相同版本：SiluAndMul 的参考定义](https://github.com/vllm-project/vllm/blob/4ba787ec9959e566d3b587a796dff07673324da5/vllm/model_executor/layers/activation.py)
+
+如果交付的 checkpoint 已经融合 Gate 与 Up，还需要核对加载器是否会再做一次键映射。[权重文件里有这个键，vLLM-Ascend 310P 为什么还报 KeyError？]({{< relref "posts/ascend-sharded-weight-loader/index.md" >}})
