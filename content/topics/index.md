@@ -41,6 +41,7 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 上下文与容量验收
 
+- [SGLang 64K 到 128K 只输出 1 个 Token，首段等待为何变成 2.73 倍？]({{< relref "posts/sglang-long-prefill-scaling/index.md" >}})
 - [256K 上下文请求成功，为什么仍出现 `truncated=1`？]({{< relref "posts/sglang-context-truncated-boundary/index.md" >}})
 
 ### 压测与可观测性

@@ -89,3 +89,5 @@ Rank 3 最早启动，Rank 4 在 **867 µs** 后启动，八个 Rank 的完成�
 参考实现与指标定义见 [SGLang v0.5.22 Benchmark 与 Profiling 文档](https://github.com/sgl-project/sglang/blob/v0.5.22/docs/docs/developer_guide/benchmark_and_profiling.mdx)、[PyTorch Profiler API](https://docs.pytorch.org/docs/stable/profiler.html)、[NVIDIA Nsight Systems GPU Metrics](https://docs.nvidia.com/nsight-systems/UserGuide/index.html#gpu-metrics) 和 [NCCL AllReduce 定义](https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html#allreduce)。
 
 对同一套服务的另一轮并发 8 采样，可以把八卡放回共同时间轴，找出请求仍在途时的设备低活跃段。[8 张 H100 平均活跃 78.6%，为什么还会一起低活跃 718 毫秒？]({{< relref "posts/h100-joint-gpu-activity/index.md" >}})
+
+把输出固定为一个 Token 后，长输入的首段等待仍可能增长得比长度更快。另一组实测用固定大小的 EXTEND 步进一步拆分了这个问题。[SGLang 64K 到 128K 只输出 1 个 Token，首段等待为何变成 2.73 倍？]({{< relref "posts/sglang-long-prefill-scaling/index.md" >}})
