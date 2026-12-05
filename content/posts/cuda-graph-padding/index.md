@@ -182,6 +182,8 @@ Y  = H₂ × W₂ + X
 
 下次验收记录有效行数、捕获档位、提交方式和实际内核，先过正确性，再量包含输入更新与输出消费的完整成本。生产是否值得切换，留给同负载的请求级测量。
 
+延伸阅读 [Transformers 静态 KV Cache 更新更快，为什么 Decode 反而变慢？]({{< relref "posts/transformers-static-kv-cache/index.md" >}})。看固定的缓存地址和后端收到的 K/V 宽度怎样影响完整 Decode。
+
 ## 资料来源
 
 - [PyTorch 2.14：CUDA Graph 的输入更新、捕获约束与内存管理](https://docs.pytorch.org/docs/2.14/notes/cuda.html#cuda-graphs)
