@@ -187,6 +187,10 @@ assert wrong == [0, 1, 0]
 print(num_sampled, outputs, wrong)
 ```
 
+## 延伸阅读
+
+- [Prefill 长短请求混批，为什么 128 Token 也要等 2.58 秒？]({{< relref "posts/prefill-length-batching/index.md" >}})，对照等宽批次、同长度分组和变长打包。
+
 ## 资料来源
 
 - 本文设备数据：一条 4096 输入 / 1 输出、并发 1 的 Qwen3.5-9B 请求，两份 TP=2 Worker Trace 与该窗口的客户端结果。本文进行了离线重算，没有新运行 GPU 实验。
