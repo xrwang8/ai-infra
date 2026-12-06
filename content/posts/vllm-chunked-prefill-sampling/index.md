@@ -189,6 +189,7 @@ print(num_sampled, outputs, wrong)
 
 ## 延伸阅读
 
+- [同一个 Seed，为什么插入另一条请求会改变采样结果？]({{< relref "posts/sampling-rng-request-order/index.md" >}})，用冻结概率区分候选采样、随机数归属与状态恢复。
 - [Prefill 长短请求混批，为什么 128 Token 也要等 2.58 秒？]({{< relref "posts/prefill-length-batching/index.md" >}})，对照等宽批次、同长度分组和变长打包。
 
 ## 资料来源

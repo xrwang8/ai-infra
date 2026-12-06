@@ -21,6 +21,7 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [同一个 Seed，为什么插入另一条请求会改变采样结果？]({{< relref "posts/sampling-rng-request-order/index.md" >}})
 - [权重文件里有这个键，vLLM-Ascend 310P 为什么还报 KeyError？]({{< relref "posts/ascend-sharded-weight-loader/index.md" >}})
 - [Triton 已经卸载，vLLM-Ascend 310P 为什么还在启动时报错？]({{< relref "posts/ascend-310p-triton-namespace/index.md" >}})
 - [HAMi 实测：8 张 H100 都空着，为什么还报显存不足？]({{< relref "posts/hami-stale-gpu-allocation/index.md" >}})
