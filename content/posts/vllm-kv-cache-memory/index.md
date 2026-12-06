@@ -165,6 +165,8 @@ memory_snapshot 实际记录到一个 1536 MiB 段：前面 512 MiB inactive，�
 
 下次查显存，先确定要解决的是同一引擎接单、把显存交给别的服务，还是单笔分配失败，再拿对应一层的计数和快照作判断。三轮最小实验解释了机制，服务里的故障还要在故障窗口采证。
 
+延伸阅读 [请求已经生成完，为什么还在 Decode 批次里占一行？]({{< relref "posts/finished-decode-row-compaction/index.md" >}})。用同一组请求对比结束标志、前向形状和连续缓存按行搬运。
+
 ## 资料来源
 
 - [vLLM v0.33.0：请求释放入口，固定提交4ba787e](https://github.com/vllm-project/vllm/blob/4ba787ec9959e566d3b587a796dff07673324da5/vllm/v1/core/kv_cache_manager.py#L629)
