@@ -107,6 +107,7 @@ for name in ("gate_up_proj.deq_scale", "up_proj.deq_scale"):
 
 ## 延伸阅读
 
+- [942 MiB 模型权重，Safetensors 加载后 RSS 为什么只涨 4 MiB？]({{< relref "posts/safetensors-mmap-first-touch/index.md" >}})，区分 Safetensors 对象载入、文件页首次访问和 dtype 转换。
 - 运行时如何切分融合矩阵，并保留每个 Rank 的 Gate／Up 对应关系。[vLLM 合并 MLP 的 TP 布局]({{< relref "posts/vllm-merged-mlp-tp-layout/index.md" >}})
 - 权重已载入后，怎样用分配器计量和峰值余量计算 KV Cache 预算。[昇腾 NPU 两次空闲显存一样，vLLM 怎么算 KV Cache 预算？]({{< relref "posts/ascend-equal-free-memory/index.md" >}})
 
