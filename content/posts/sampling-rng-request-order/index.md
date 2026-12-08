@@ -127,6 +127,7 @@ print("restored state:", torch.equal(torch.rand(16, generator=restored), expecte
 
 ## 延伸阅读
 
+- [投机解码接受率 99.92%，为什么输出分布反而错了？]({{< relref "posts/speculative-sampling-proposal-contract/index.md" >}})，核对草稿实际采样分布、验收比与拒绝补抽。
 - [vLLM 分块 Prefill 已经采样四次，为什么只输出一个 Token？]({{< relref "posts/vllm-chunked-prefill-sampling/index.md" >}})，区分候选采样与最终提交。
 - [Prefill 长短请求混批，为什么 128 Token 也要等 2.58 秒？]({{< relref "posts/prefill-length-batching/index.md" >}})，看请求重排和物理批形状如何改变模型计算。
 
