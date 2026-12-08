@@ -36,6 +36,7 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [512 个历史 Token 都在，打开 is_causal 为什么只看见第一个？]({{< relref "posts/sdpa-cached-causal-alignment/index.md" >}})
 - [请求已经生成完，为什么还在 Decode 批次里占一行？]({{< relref "posts/finished-decode-row-compaction/index.md" >}})
 - [Transformers 静态 KV Cache 更新更快，为什么 Decode 反而变慢？]({{< relref "posts/transformers-static-kv-cache/index.md" >}})
 - [昇腾 NPU 两次空闲显存一样，vLLM 怎么算 KV Cache 预算？]({{< relref "posts/ascend-equal-free-memory/index.md" >}})

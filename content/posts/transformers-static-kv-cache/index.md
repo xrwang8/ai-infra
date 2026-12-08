@@ -139,6 +139,7 @@ static returned width: 16 same address: True
 
 ## 延伸阅读
 
+- [512 个历史 Token 都在，打开 is_causal 为什么只看见第一个？]({{< relref "posts/sdpa-cached-causal-alignment/index.md" >}})，核对静态容量和缓存有效长度对应的因果位置。
 - [vLLM 怎样从每卡显存推导 KV 容量]({{< relref "posts/vllm-kv-capacity-denominator/index.md" >}})，对照分页池的预留空间和可用 Token 数。
 - [CUDA Graph 的固定尺寸什么时候值得填充]({{< relref "posts/cuda-graph-padding/index.md" >}})，理解固定形状减少提交成本时，设备端可能增加哪些工作。
 
