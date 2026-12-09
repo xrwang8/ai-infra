@@ -36,6 +36,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [同一段文本，位置平移后还能复用 KV Cache 吗？]({{< relref "posts/rope-kv-position-rebase/index.md" >}})
+
 - [512 个历史 Token 都在，打开 is_causal 为什么只看见第一个？]({{< relref "posts/sdpa-cached-causal-alignment/index.md" >}})
 - [请求已经生成完，为什么还在 Decode 批次里占一行？]({{< relref "posts/finished-decode-row-compaction/index.md" >}})
 - [Transformers 静态 KV Cache 更新更快，为什么 Decode 反而变慢？]({{< relref "posts/transformers-static-kv-cache/index.md" >}})

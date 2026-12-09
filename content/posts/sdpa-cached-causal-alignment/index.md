@@ -102,6 +102,8 @@ Paged KV 里需要额外把逻辑坐标和物理页区分开。请求可以把�
 
 ## 延伸阅读
 
+- [同一段文本，位置平移后还能复用 KV Cache 吗？]({{< relref "posts/rope-kv-position-rebase/index.md" >}})，区分 RoPE 坐标变化和上下文状态变化。
+
 - [Transformers 静态 KV Cache 更新更快，为什么 Decode 反而变慢？]({{< relref "posts/transformers-static-kv-cache/index.md" >}})，区分缓存容量与后端可见的 K/V 范围。
 - [只投影最后一行，1K Prefill 为什么能少近 593 MiB logits？]({{< relref "posts/prefill-logits-position-selection/index.md" >}})，看只保留末位输出与模型主体计算的区别。
 
