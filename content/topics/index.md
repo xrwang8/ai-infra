@@ -21,6 +21,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [模型已命中 stop，为什么最后一个 Token 还会带出多余字符？]({{< relref "posts/stop-string-token-boundary/index.md" >}})
+
 - [投机解码接受率 99.92%，为什么输出分布反而错了？]({{< relref "posts/speculative-sampling-proposal-contract/index.md" >}})
 - [942 MiB 模型权重，Safetensors 加载后 RSS 为什么只涨 4 MiB？]({{< relref "posts/safetensors-mmap-first-touch/index.md" >}})
 - [只投影最后一行，1K Prefill 为什么能少近 593 MiB logits？]({{< relref "posts/prefill-logits-position-selection/index.md" >}})
