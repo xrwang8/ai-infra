@@ -38,6 +38,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [滑窗 KV 已经只留 127 个位置，为什么还占着 24 MiB？]({{< relref "posts/sliding-window-kv-storage/index.md" >}})
+
 - [同一段文本，位置平移后还能复用 KV Cache 吗？]({{< relref "posts/rope-kv-position-rebase/index.md" >}})
 
 - [512 个历史 Token 都在，打开 is_causal 为什么只看见第一个？]({{< relref "posts/sdpa-cached-causal-alignment/index.md" >}})
