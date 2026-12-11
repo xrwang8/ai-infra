@@ -100,6 +100,8 @@ Emoji 对照还有一个工程细节，最长 stop 的长度为一时，固定�
 
 ## 延伸阅读
 
+- [JSON 语法明明允许继续，为什么 top-k 会把候选删光？]({{< relref "posts/grammar-mask-before-topk/index.md" >}})，分析合法候选和采样过滤的执行顺序。
+
 - [SGLang 流式推理实测：TPOT P95 只有 15 毫秒，为什么两段输出能隔 263 毫秒？]({{< relref "posts/sglang-sse-verify-boundaries/index.md" >}})，理解模型步骤与流式交付事件的区别。
 - [投机解码接受率 99.92%，为什么输出分布反而错了？]({{< relref "posts/speculative-sampling-proposal-contract/index.md" >}})，区分候选验收与最终提交的 Token。
 

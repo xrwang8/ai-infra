@@ -21,6 +21,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [JSON 语法明明允许继续，为什么 top-k 会把候选删光？]({{< relref "posts/grammar-mask-before-topk/index.md" >}})
+
 - [模型已命中 stop，为什么最后一个 Token 还会带出多余字符？]({{< relref "posts/stop-string-token-boundary/index.md" >}})
 
 - [投机解码接受率 99.92%，为什么输出分布反而错了？]({{< relref "posts/speculative-sampling-proposal-contract/index.md" >}})
