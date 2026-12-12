@@ -61,6 +61,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 上下文与容量验收
 
+- [加一个全 1 的 Mask，Packed Prefill 为什么对不上逐条跑？]({{< relref "posts/packed-prefill-request-boundary/index.md" >}})
+
 - [Prefill 长短请求混批，为什么 128 Token 也要等 2.58 秒？]({{< relref "posts/prefill-length-batching/index.md" >}})
 - [SGLang 64K 到 128K 只输出 1 个 Token，首段等待为何变成 2.73 倍？]({{< relref "posts/sglang-long-prefill-scaling/index.md" >}})
 - [256K 上下文请求成功，为什么仍出现 `truncated=1`？]({{< relref "posts/sglang-context-truncated-boundary/index.md" >}})

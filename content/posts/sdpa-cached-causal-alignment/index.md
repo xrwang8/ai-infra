@@ -102,6 +102,8 @@ Paged KV 里需要额外把逻辑坐标和物理页区分开。请求可以把�
 
 ## 延伸阅读
 
+- [加一个全 1 的 Mask，Packed Prefill 为什么对不上逐条跑？]({{< relref "posts/packed-prefill-request-boundary/index.md" >}})，理解多请求边界与因果遮蔽。
+
 - [同一段文本，位置平移后还能复用 KV Cache 吗？]({{< relref "posts/rope-kv-position-rebase/index.md" >}})，区分 RoPE 坐标变化和上下文状态变化。
 
 - [Transformers 静态 KV Cache 更新更快，为什么 Decode 反而变慢？]({{< relref "posts/transformers-static-kv-cache/index.md" >}})，区分缓存容量与后端可见的 K/V 范围。
