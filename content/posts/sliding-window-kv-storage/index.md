@@ -105,6 +105,8 @@ Qwen2.5-0.5B 每层有两个 KV 头，每头宽 64。FP32 下，每个位置的 
 
 ## 延伸阅读
 
+- [只取 Attention 最后一行，为什么还占着 336 MiB？]({{< relref "posts/attention-output-retention/index.md" >}})，对比注意力诊断的 View 和实际持有的存储。
+
 - [同一段 Prompt，只返回一条结果，Beam Search 为什么用四份 KV？]({{< relref "posts/beam-search-kv-cache-reorder/index.md" >}})，分析 Beam 的缓存行与重排。
 
 - [Transformers 静态 KV Cache 更新更快，为什么 Decode 反而变慢？]({{< relref "posts/transformers-static-kv-cache/index.md" >}})，比较静态容量和 Attention 可见宽度。

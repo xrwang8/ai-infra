@@ -69,6 +69,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 压测与可观测性
 
+- [只取 Attention 最后一行，为什么还占着 336 MiB？]({{< relref "posts/attention-output-retention/index.md" >}})
+
 - [8 张 H100 平均活跃 78.6%，为什么还会一起低活跃 718 毫秒？]({{< relref "posts/h100-joint-gpu-activity/index.md" >}})
 - [SGLang 流式推理实测：TPOT P95 只有 15 毫秒，为什么两段输出能隔 263 毫秒？]({{< relref "posts/sglang-sse-verify-boundaries/index.md" >}})
 - [SGLang Goodput 实测：总吞吐涨了 18%，达标输出为何从 523 掉到 30 Token/s？]({{< relref "posts/sglang-joint-slo-goodput/index.md" >}})
