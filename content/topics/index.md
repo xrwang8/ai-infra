@@ -21,6 +21,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [同一张图，最长边只多设 1 像素，为什么多出 266 个输入 Token？]({{< relref "posts/smolvlm-image-tiles/index.md" >}})
+
 - [采样器已经升到 FP32，为什么贪心还是换了 Token？]({{< relref "posts/bf16-lm-head-top1/index.md" >}})
 
 - [JSON 语法明明允许继续，为什么 top-k 会把候选删光？]({{< relref "posts/grammar-mask-before-topk/index.md" >}})
