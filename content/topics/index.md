@@ -42,6 +42,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [同样是 INT4 KV Cache，换个分组方向，误差为什么能差十倍？]({{< relref "posts/kv-int4-grouping-axis/index.md" >}})
+
 - [同一段 Prompt，只返回一条结果，Beam Search 为什么用四份 KV？]({{< relref "posts/beam-search-kv-cache-reorder/index.md" >}})
 
 - [滑窗 KV 已经只留 127 个位置，为什么还占着 24 MiB？]({{< relref "posts/sliding-window-kv-storage/index.md" >}})
