@@ -44,6 +44,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [明明只在末尾加了一个换行，为什么上一页 KV Cache 也要重算？]({{< relref "posts/prefix-cache-tokenizer-boundary/index.md" >}})
+
 - [同样是 INT4 KV Cache，换个分组方向，误差为什么能差十倍？]({{< relref "posts/kv-int4-grouping-axis/index.md" >}})
 
 - [同一段 Prompt，只返回一条结果，Beam Search 为什么用四份 KV？]({{< relref "posts/beam-search-kv-cache-reorder/index.md" >}})

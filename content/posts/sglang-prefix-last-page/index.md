@@ -124,3 +124,7 @@ DeepSeek V4 系列在对应版本的模型配置分支里，在本例 CUDA 路�
 - [请求匹配上限与 Extend 路径](https://github.com/sgl-project/sglang/blob/baa9befa381511cd4d56f83980951e5a45fffc6d/python/sglang/srt/managers/schedule_batch.py#L1653-L1706) · [RadixKey 的页对齐](https://github.com/sgl-project/sglang/blob/baa9befa381511cd4d56f83980951e5a45fffc6d/python/sglang/srt/mem_cache/radix_cache.py#L147-L151)
 - [DeepSeek V4.1 Flash 1017 官方模型卡](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)
 - 测量来自既有 8 卡 H100 部署的六份客户端原始记录、同轮调度日志及环境快照，结论经离线复算。
+
+## 延伸阅读
+
+- [末尾加一个换行，为什么上一页 KV Cache 也可能重算？]({{< relref "posts/prefix-cache-tokenizer-boundary/index.md" >}})
