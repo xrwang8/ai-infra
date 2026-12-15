@@ -108,6 +108,8 @@ KIVI 论文实验也讨论了 K 和 V 适合不同的分组方向，核心是 Ke
 
 ## 延伸阅读
 
+- [GQA 只存 2 个 KV 头，为什么一步 Decode 还复制了 336 MiB？]({{< relref "posts/gqa-decode-kv-expansion/index.md" >}})
+
 - [滑窗 KV 已经只留 127 个位置，为什么还占着 24 MiB？]({{< relref "posts/sliding-window-kv-storage/index.md" >}})，区分缓存逻辑形状和底层存储。
 - [采样器已经升到 FP32，为什么贪心还是换了 Token？]({{< relref "posts/bf16-lm-head-top1/index.md" >}})，看输出舍入对候选排序的影响。
 

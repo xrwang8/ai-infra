@@ -44,6 +44,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [GQA 只存 2 个 KV 头，为什么一步 Decode 还复制了 336 MiB？]({{< relref "posts/gqa-decode-kv-expansion/index.md" >}})
+
 - [明明只在末尾加了一个换行，为什么上一页 KV Cache 也要重算？]({{< relref "posts/prefix-cache-tokenizer-boundary/index.md" >}})
 
 - [同样是 INT4 KV Cache，换个分组方向，误差为什么能差十倍？]({{< relref "posts/kv-int4-grouping-axis/index.md" >}})
@@ -74,6 +76,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 - [256K 上下文请求成功，为什么仍出现 `truncated=1`？]({{< relref "posts/sglang-context-truncated-boundary/index.md" >}})
 
 ### 压测与可观测性
+
+- [四路并发的 Embedding 先算完，为什么 Batch=4 反而更省 CPU？]({{< relref "posts/cpu-embedding-thread-batch/index.md" >}})
 
 - [只取 Attention 最后一行，为什么还占着 336 MiB？]({{< relref "posts/attention-output-retention/index.md" >}})
 

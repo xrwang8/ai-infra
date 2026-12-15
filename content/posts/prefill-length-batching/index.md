@@ -114,6 +114,8 @@ print("dense slots:", padded_slots, "packed slots:", offsets[-1])
 
 ## 延伸阅读
 
+- [四路并发的 Embedding 先算完，为什么 Batch=4 反而更省 CPU？]({{< relref "posts/cpu-embedding-thread-batch/index.md" >}})
+
 - [vLLM 分块 Prefill 已经采样四次，为什么只输出一个 Token？]({{< relref "posts/vllm-chunked-prefill-sampling/index.md" >}})，看每步处理进度和请求何时真正能发出预测。
 - [Transformers 静态 KV Cache 更新更快，为什么 Decode 反而变慢？]({{< relref "posts/transformers-static-kv-cache/index.md" >}})，区分缓存分配、有效序列长度与 Attention 收到的物理宽度。
 
