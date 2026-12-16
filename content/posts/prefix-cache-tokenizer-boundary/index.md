@@ -94,6 +94,8 @@ vLLM 的块键也有类似的因果约束。它在构建完整块哈希时把这
 
 ## 延伸阅读
 
+- [同样 512 个 Token，换了 LoRA，为什么首层 KV 一样也不能直接续写？]({{< relref "posts/lora-kv-cache-identity/index.md" >}})
+
 - [32K 输入原样重放，SGLang 为什么还要算最后 256 个 Token？]({{< relref "posts/sglang-prefix-last-page/index.md" >}})
 - [同一张图，最长边只多设 1 像素，为什么多出 266 个输入 Token？]({{< relref "posts/smolvlm-image-tiles/index.md" >}})
 
