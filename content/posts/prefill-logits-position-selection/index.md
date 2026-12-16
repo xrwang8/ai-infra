@@ -126,6 +126,8 @@ vLLM v0.34.0 已改用 Model Runner V2。普通采样路径仍用 `logits_indice
 
 ## 延伸阅读
 
+- [四个词表分片各取 Top-5，为什么合起来会选错 Token？]({{< relref "posts/vocab-shard-logprobs/index.md" >}})
+
 - [采样器已经升到 FP32，为什么贪心还是换了 Token？]({{< relref "posts/bf16-lm-head-top1/index.md" >}})，检查输出头舍入和贪心并列。
 
 - [vLLM 分块 Prefill 已经采样四次，为什么只输出一个 Token？]({{< relref "posts/vllm-chunked-prefill-sampling/index.md" >}})，核对分块时执行词表投影与对外交付有效 Token 的区别。
