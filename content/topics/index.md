@@ -46,6 +46,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [动态 RoPE 只多了一个 Token，为什么旧 KV 会和新 Query 对不上？]({{< relref "posts/dynamic-rope-kv-frequency/index.md" >}})
+
 - [同样 512 个 Token，换了 LoRA，为什么首层 KV 一样也不能直接续写？]({{< relref "posts/lora-kv-cache-identity/index.md" >}})
 
 - [GQA 只存 2 个 KV 头，为什么一步 Decode 还复制了 336 MiB？]({{< relref "posts/gqa-decode-kv-expansion/index.md" >}})

@@ -118,6 +118,8 @@ shifted_key = key * cos + rotate_half * sin
 
 ## 延伸阅读
 
+- [动态 RoPE 只多了一个 Token，为什么旧 KV 会和新 Query 对不上？]({{< relref "posts/dynamic-rope-kv-frequency/index.md" >}})
+
 - [512 个历史 Token 都在，打开 is_causal 为什么只看见第一个？]({{< relref "posts/sdpa-cached-causal-alignment/index.md" >}})，区分缓存位置和因果可见范围。
 - [同样共享 4K 前缀，为什么 vLLM 一次命中 3,696 Token，另一次命中 0？]({{< relref "posts/vllm-prefix-checkpoint-history/index.md" >}})，理解前缀缓存的匹配边界。
 
