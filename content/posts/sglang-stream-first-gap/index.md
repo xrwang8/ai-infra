@@ -129,6 +129,10 @@ def stream_gaps(chunk_times):
 
 延伸阅读：[为什么加并发会推迟首段到达]({{< relref "posts/sglang-h100-prefill-profiling/index.md" >}}) · [同一服务怎样区分客户端在途、调度排队和运行数]({{< relref "posts/sglang-queue-counter-sampling/index.md" >}})。
 
+## 延伸阅读
+
+- [服务端逐条输出，为什么 gzip 让客户端等到最后才收到 SSE？]({{< relref "posts/sse-gzip-flush/index.md" >}})
+
 ## 资料来源
 
 1. [EvalScope v1.14.0，BenchmarkData.finalize 的 TPOT 与 chunk 间隔](https://github.com/modelscope/evalscope/blob/v1.14.0/evalscope/perf/utils/benchmark_util.py#L103-L120)

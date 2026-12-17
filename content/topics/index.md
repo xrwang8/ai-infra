@@ -83,6 +83,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 压测与可观测性
 
+- [服务端逐条输出，为什么 gzip 让客户端等到最后才收到 SSE？]({{< relref "posts/sse-gzip-flush/index.md" >}})
+
 - [四路并发的 Embedding 先算完，为什么 Batch=4 反而更省 CPU？]({{< relref "posts/cpu-embedding-thread-batch/index.md" >}})
 
 - [只取 Attention 最后一行，为什么还占着 336 MiB？]({{< relref "posts/attention-output-retention/index.md" >}})
