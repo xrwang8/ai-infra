@@ -46,6 +46,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [投机解码接受 4 个草稿，为什么 KV 要裁到 516，而文本已经有 517 个 Token？]({{< relref "posts/speculative-kv-rollback/index.md" >}})
+
 - [动态 RoPE 只多了一个 Token，为什么旧 KV 会和新 Query 对不上？]({{< relref "posts/dynamic-rope-kv-frequency/index.md" >}})
 
 - [同样 512 个 Token，换了 LoRA，为什么首层 KV 一样也不能直接续写？]({{< relref "posts/lora-kv-cache-identity/index.md" >}})
