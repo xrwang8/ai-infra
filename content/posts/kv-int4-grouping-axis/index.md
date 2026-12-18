@@ -108,6 +108,8 @@ KIVI 论文实验也讨论了 K 和 V 适合不同的分组方向，核心是 Ke
 
 ## 延伸阅读
 
+- [同一份 INT8 权重，为什么 16 行更快，128 行反而落后？]({{< relref "posts/int8-dynamic-batch-range/index.md" >}})
+
 - [GQA 只存 2 个 KV 头，为什么一步 Decode 还复制了 336 MiB？]({{< relref "posts/gqa-decode-kv-expansion/index.md" >}})
 
 - [滑窗 KV 已经只留 127 个位置，为什么还占着 24 MiB？]({{< relref "posts/sliding-window-kv-storage/index.md" >}})，区分缓存逻辑形状和底层存储。
