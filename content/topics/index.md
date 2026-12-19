@@ -21,6 +21,10 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [采样惩罚只改 832 个分数，为什么每步要清两张 37 MiB 的表？]({{< relref "posts/sampling-penalty-history/index.md" >}})
+
+- [同样 256 条 MoE 路由，为什么有一批要向专家送入 448 行？]({{< relref "posts/moe-expert-padding/index.md" >}})
+
 - [同一份 INT8 权重，为什么 16 行更快，128 行反而落后？]({{< relref "posts/int8-dynamic-batch-range/index.md" >}})
 
 - [四个词表分片各取 Top-5，为什么合起来会选错 Token？]({{< relref "posts/vocab-shard-logprobs/index.md" >}})

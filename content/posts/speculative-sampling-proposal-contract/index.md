@@ -102,6 +102,8 @@ Transformers 4.57.6 的 `_speculative_sampling()` 能看到这个接口的消费
 
 ## 延伸阅读
 
+- [采样惩罚只改 832 个分数，为什么每步要清两张 37 MiB 的表？]({{< relref "posts/sampling-penalty-history/index.md" >}})
+
 - [投机解码接受 4 个草稿，为什么 KV 要裁到 516，而文本已经有 517 个 Token？]({{< relref "posts/speculative-kv-rollback/index.md" >}})
 
 - [同一个 Seed，为什么插入另一条请求会改变采样结果？]({{< relref "posts/sampling-rng-request-order/index.md" >}})，区分概率契约与随机流归属。

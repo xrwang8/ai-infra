@@ -128,3 +128,7 @@ TP 推理里，各卡可能只算出一部分结果。例如行并行线性层�
 这里最终能确认的是，**八卡短窗口的 GPU 时间线长时间被 NCCL Kernel 覆盖**，而且这个观察在去重和纳入首步后仍然成立。接下来需要用逐操作的配对记录和链路数据，量出时间分别花在等待、协议推进和实际传输的哪一环。文章中的数字来自八份历史原始 trace、三轮请求记录和服务端计数器的离线重算。
 
 延伸阅读 · [八卡 H100 上，如何把同一次 AllReduce 对齐到八个 Rank]({{< relref "posts/sglang-h100-prefill-profiling/index.md" >}}) · [从 vLLM 的自定义 AllReduce 分派追到设备 Kernel]({{< relref "posts/vllm-custom-allreduce-selection/index.md" >}})
+
+## 延伸阅读
+
+- [同样 256 条 MoE 路由，为什么有一批要向专家送入 448 行？]({{< relref "posts/moe-expert-padding/index.md" >}})
