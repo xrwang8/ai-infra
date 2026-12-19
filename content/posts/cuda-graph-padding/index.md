@@ -190,3 +190,7 @@ Y  = H₂ × W₂ + X
 - [vLLM v0.33.0：尺寸映射、批次描述与模式分派，固定提交 4ba787e](https://github.com/vllm-project/vllm/blob/4ba787ec9959e566d3b587a796dff07673324da5/vllm/v1/cudagraph_dispatcher.py)
 - [vLLM v0.33.0：捕获尺寸配置及自动生成模式](https://github.com/vllm-project/vllm/blob/4ba787ec9959e566d3b587a796dff07673324da5/vllm/config/compilation.py#L695)
 - [vLLM v0.33.0：图包装器、捕获与重放路径](https://github.com/vllm-project/vllm/blob/4ba787ec9959e566d3b587a796dff07673324da5/vllm/compilation/cuda_graph.py#L235)
+
+## 延伸阅读
+
+- [同一段 Decode MLP，为什么换个批大小就重新编译？]({{< relref "posts/dynamo-shape-guards/index.md" >}})
