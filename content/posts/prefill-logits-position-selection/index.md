@@ -126,6 +126,8 @@ vLLM v0.34.0 已改用 Model Runner V2。普通采样路径仍用 `logits_indice
 
 ## 延伸阅读
 
+- [Attention mask 已经屏蔽 PAD，为什么 Qwen 还是从填充位置开始生成？]({{< relref "posts/decoder-padding-logit-index/index.md" >}})
+
 - [四个词表分片各取 Top-5，为什么合起来会选错 Token？]({{< relref "posts/vocab-shard-logprobs/index.md" >}})
 
 - [采样器已经升到 FP32，为什么贪心还是换了 Token？]({{< relref "posts/bf16-lm-head-top1/index.md" >}})，检查输出头舍入和贪心并列。

@@ -21,6 +21,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [Attention mask 已经屏蔽 PAD，为什么 Qwen 还是从填充位置开始生成？]({{< relref "posts/decoder-padding-logit-index/index.md" >}})
+
 - [同一段 Decode MLP，为什么换个批大小就重新编译？]({{< relref "posts/dynamo-shape-guards/index.md" >}})
 
 - [采样惩罚只改 832 个分数，为什么每步要清两张 37 MiB 的表？]({{< relref "posts/sampling-penalty-history/index.md" >}})
