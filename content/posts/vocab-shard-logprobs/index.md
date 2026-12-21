@@ -102,6 +102,8 @@ description: "用 Qwen CPU 词表投影对照局部与全局归一化，分析 T
 
 ## 延伸阅读
 
+- [同一模型的 PPL 从 12.68 涨到 20.97，切成小窗口改变了什么？]({{< relref "posts/perplexity-window-accounting/index.md" >}})
+
 - [只投影最后一行，1K Prefill 为什么能少近 593 MiB logits？]({{< relref "posts/prefill-logits-position-selection/index.md" >}})
 
 ## 资料来源

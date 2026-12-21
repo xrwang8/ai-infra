@@ -95,6 +95,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 压测与可观测性
 
+- [同一模型的 PPL 从 12.68 涨到 20.97，切成小窗口改变了什么？]({{< relref "posts/perplexity-window-accounting/index.md" >}})
+
 - [服务端逐条输出，为什么 gzip 让客户端等到最后才收到 SSE？]({{< relref "posts/sse-gzip-flush/index.md" >}})
 
 - [四路并发的 Embedding 先算完，为什么 Batch=4 反而更省 CPU？]({{< relref "posts/cpu-embedding-thread-batch/index.md" >}})
