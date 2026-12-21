@@ -97,6 +97,8 @@ gzip 封装有自己的头、压缩块和结束校验。第一次压缩小段数
 
 ## 延伸阅读
 
+- [慢客户端停止读取，为什么另一条流也会卡 204 ms？]({{< relref "posts/stream-backpressure-isolation/index.md" >}})
+
 - [SGLang 流式首字间隔分析]({{< relref "posts/sglang-stream-first-gap/index.md" >}})
 
 ## 资料来源
