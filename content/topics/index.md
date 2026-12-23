@@ -21,6 +21,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [模型已经出了 Token，为什么流里还没有字？实测 TextStreamer 的两段开销]({{< relref "posts/stream-detokenization/index.md" >}})
+
 - [CPU Decode 从 142 ms 降到 38 ms：PyTorch autocast 权重缓存如何生效？]({{< relref "posts/autocast-weight-cache/index.md" >}})
 
 - [Attention mask 已经屏蔽 PAD，为什么 Qwen 还是从填充位置开始生成？]({{< relref "posts/decoder-padding-logit-index/index.md" >}})
