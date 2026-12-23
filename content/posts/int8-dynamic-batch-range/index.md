@@ -102,6 +102,8 @@ description: "基于 Qwen 门控投影的 CPU 实测，分析动态 INT8 在不�
 
 ## 延伸阅读
 
+- [CPU Decode 从 142 ms 降到 38 ms：PyTorch autocast 权重缓存如何生效？]({{< relref "posts/autocast-weight-cache/index.md" >}})
+
 - [同样是 INT4 KV Cache，换个分组方向，误差为什么能差十倍？]({{< relref "posts/kv-int4-grouping-axis/index.md" >}})
 
 ## 资料来源
