@@ -100,6 +100,8 @@ Mask 保持原来的 [B, 1, 1, S]，其头维与查询维各为 1。广播后两
 
 ## 延伸阅读
 
+- [512 个 Token 的 KV Cache 只存一份，为什么第一步 Decode 又涨到 96 MiB？]({{< relref "posts/kv-fanout-expand-cat/index.md" >}})：沿分支批维共享 KV 时，为什么动态追加仍会物化历史。
+
 - [同样是 INT4 KV Cache，换个分组方向，误差为什么能差十倍？]({{< relref "posts/kv-int4-grouping-axis/index.md" >}})
 
 ## 资料来源
