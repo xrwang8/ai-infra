@@ -21,6 +21,10 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [只输出 64 个 Token，为什么 generate 的返回值能多持有 74 MiB？]({{< relref "posts/generate-score-retention/index.md" >}})
+
+- [Top-p 只留下 3 个候选，为什么还要给 151,936 项排序？]({{< relref "posts/top-p-candidate-mass/index.md" >}})
+
 - [512 个 Token 的 KV Cache 只存一份，为什么第一步 Decode 又涨到 96 MiB？]({{< relref "posts/kv-fanout-expand-cat/index.md" >}})
 
 - [模型已经出了 Token，为什么流里还没有字？实测 TextStreamer 的两段开销]({{< relref "posts/stream-detokenization/index.md" >}})

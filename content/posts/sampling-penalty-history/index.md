@@ -94,6 +94,8 @@ description: "基于 Qwen CPU 对照解释重复、频率与存在惩罚的历�
 
 ## 延伸阅读
 
+- [Top-p 只留下 3 个候选，为什么还要给 151,936 项排序？]({{< relref "posts/top-p-candidate-mass/index.md" >}})
+
 - [投机解码接受率 99.92%，为什么输出分布反而错了？]({{< relref "posts/speculative-sampling-proposal-contract/index.md" >}})
 
 ## 资料来源

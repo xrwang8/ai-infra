@@ -126,6 +126,8 @@ vLLM v0.34.0 已改用 Model Runner V2。普通采样路径仍用 `logits_indice
 
 ## 延伸阅读
 
+- [只输出 64 个 Token，为什么 generate 的返回值能多持有 74 MiB？]({{< relref "posts/generate-score-retention/index.md" >}})
+
 - [Attention mask 已经屏蔽 PAD，为什么 Qwen 还是从填充位置开始生成？]({{< relref "posts/decoder-padding-logit-index/index.md" >}})
 
 - [四个词表分片各取 Top-5，为什么合起来会选错 Token？]({{< relref "posts/vocab-shard-logprobs/index.md" >}})
