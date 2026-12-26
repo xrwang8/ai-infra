@@ -102,6 +102,8 @@ description: "通过本机 TCP 回环对照共享写入、独立队列与过载�
 
 - [服务端逐条输出，为什么 gzip 让客户端等到最后才收到 SSE？]({{< relref "posts/sse-gzip-flush/index.md" >}})
 
+相关阅读：[同样等了半秒，为什么把推理移到线程池后，健康探针还是慢？]({{< relref "posts/inference-probe-executor-isolation/index.md" >}}) 讨论模型工作占用事件循环和共享线程池时的探针延迟。
+
 ## 资料来源
 
 - [Python 3.12 asyncio Streams](https://docs.python.org/3.12/library/asyncio-stream.html) · [asyncio Queue](https://docs.python.org/3.12/library/asyncio-queue.html) · [CPython v3.12.12 streams.py](https://github.com/python/cpython/blob/v3.12.12/Lib/asyncio/streams.py) · [selector transport](https://github.com/python/cpython/blob/v3.12.12/Lib/asyncio/selector_events.py)

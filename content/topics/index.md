@@ -21,6 +21,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [同样等了半秒，为什么把推理移到线程池后，健康探针还是慢？]({{< relref "posts/inference-probe-executor-isolation/index.md" >}})
+
 - [Q/K/V 从三次投影合成一次，为什么整模型 Prefill 没有变快？]({{< relref "posts/qkv-projection-packing/index.md" >}})
 
 - [只输出 64 个 Token，为什么 generate 的返回值能多持有 74 MiB？]({{< relref "posts/generate-score-retention/index.md" >}})
