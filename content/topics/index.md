@@ -21,6 +21,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [Q/K/V 从三次投影合成一次，为什么整模型 Prefill 没有变快？]({{< relref "posts/qkv-projection-packing/index.md" >}})
+
 - [只输出 64 个 Token，为什么 generate 的返回值能多持有 74 MiB？]({{< relref "posts/generate-score-retention/index.md" >}})
 
 - [Top-p 只留下 3 个候选，为什么还要给 151,936 项排序？]({{< relref "posts/top-p-candidate-mass/index.md" >}})
