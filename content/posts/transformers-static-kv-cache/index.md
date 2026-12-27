@@ -145,6 +145,8 @@ static returned width: 16 same address: True
 - [vLLM 怎样从每卡显存推导 KV 容量]({{< relref "posts/vllm-kv-capacity-denominator/index.md" >}})，对照分页池的预留空间和可用 Token 数。
 - [CUDA Graph 的固定尺寸什么时候值得填充]({{< relref "posts/cuda-graph-padding/index.md" >}})，理解固定形状减少提交成本时，设备端可能增加哪些工作。
 
+相关阅读：[KV Cache 只有 3.19 MiB，为什么还留住了 343 MiB？]({{< relref "posts/kv-autograd-lifetime/index.md" >}}) 分析计算图与缓存引用带来的另一类存储生命周期。
+
 ## 资料来源
 
 - [Qwen2.5-0.5B-Instruct 固定模型配置](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/7ae557604adf67be50417f59c2c2f167def9a775/config.json)

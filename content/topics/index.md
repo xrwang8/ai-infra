@@ -70,6 +70,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [KV Cache 只有 3.19 MiB，为什么还留住了 343 MiB？]({{< relref "posts/kv-autograd-lifetime/index.md" >}})
+
 - [投机解码接受 4 个草稿，为什么 KV 要裁到 516，而文本已经有 517 个 Token？]({{< relref "posts/speculative-kv-rollback/index.md" >}})
 
 - [动态 RoPE 只多了一个 Token，为什么旧 KV 会和新 Query 对不上？]({{< relref "posts/dynamic-rope-kv-frequency/index.md" >}})
