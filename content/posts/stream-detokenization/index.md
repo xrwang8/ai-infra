@@ -108,6 +108,8 @@ Tokenizers 0.22.2 的 DecodeStream 内部保留一个 ID 后缀、一个已提�
 
 - [模型已命中 stop，为什么最后一个 Token 还会带出多余字符？]({{< relref "posts/stop-string-token-boundary/index.md" >}})：停止字符串跨 Token 的匹配和文本截断。
 
+相关阅读：[Decode 少了 23 次主机读回，为什么整段生成没有更快？]({{< relref "posts/mps-decode-host-readback/index.md" >}}) 对照设备输出何时到达主机。
+
 ## 资料来源
 
 - [Transformers v4.57.6 Streamer 源码](https://github.com/huggingface/transformers/blob/v4.57.6/src/transformers/generation/streamers.py) · [生成回调路径](https://github.com/huggingface/transformers/blob/v4.57.6/src/transformers/generation/utils.py)
