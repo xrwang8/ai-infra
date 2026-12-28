@@ -124,6 +124,8 @@ no_grad 与 inference_mode 都能避免本文这条反向图路径。后者还�
 
 相关阅读：[Transformers 静态 KV Cache 更新更快，为什么 Decode 反而变慢？]({{< relref "posts/transformers-static-kv-cache/index.md" >}}) 讨论另一种缓存实现的分配与计算边界。
 
+相关阅读：[KV Cache 已经释放，为什么 MPS 还显示占用 2.10 GiB？]({{< relref "posts/mps-kv-allocator-lifetime/index.md" >}}) 对照张量活跃量、驱动计数和缓存池。
+
 ## 资料来源
 
 - [PyTorch 2.10 Autograd mechanics](https://docs.pytorch.org/docs/2.10/notes/autograd.html) · [saved_tensors_hooks](https://docs.pytorch.org/docs/2.10/autograd.html#torch.autograd.graph.saved_tensors_hooks) · [Tensor.detach](https://docs.pytorch.org/docs/2.10/generated/torch.Tensor.detach.html)

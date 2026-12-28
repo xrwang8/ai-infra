@@ -72,6 +72,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### KV Cache
 
+- [KV Cache 已经释放，为什么 MPS 还显示占用 2.10 GiB？]({{< relref "posts/mps-kv-allocator-lifetime/index.md" >}})
+
 - [KV Cache 只有 3.19 MiB，为什么还留住了 343 MiB？]({{< relref "posts/kv-autograd-lifetime/index.md" >}})
 
 - [投机解码接受 4 个草稿，为什么 KV 要裁到 516，而文本已经有 517 个 Token？]({{< relref "posts/speculative-kv-rollback/index.md" >}})
