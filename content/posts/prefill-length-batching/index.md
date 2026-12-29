@@ -119,6 +119,8 @@ print("dense slots:", padded_slots, "packed slots:", offsets[-1])
 - [vLLM 分块 Prefill 已经采样四次，为什么只输出一个 Token？]({{< relref "posts/vllm-chunked-prefill-sampling/index.md" >}})，看每步处理进度和请求何时真正能发出预测。
 - [Transformers 静态 KV Cache 更新更快，为什么 Decode 反而变慢？]({{< relref "posts/transformers-static-kv-cache/index.md" >}})，区分缓存分配、有效序列长度与 Attention 收到的物理宽度。
 
+相关阅读：[同一块 GPU 开两个推理进程，两条请求快了多少，又多留了多少权重？]({{< relref "posts/mps-workers-versus-batching/index.md" >}}) 对照多进程与合批的资源和数值边界。
+
 ## 资料来源
 
 - [Qwen2.5-0.5B-Instruct 固定修订的模型配置](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/7ae557604adf67be50417f59c2c2f167def9a775/config.json)
