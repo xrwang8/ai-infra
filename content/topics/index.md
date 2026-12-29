@@ -21,6 +21,8 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 
 ### 推理运行时与设备
 
+- [客户端超时重试，为什么同一个推理请求会在服务端算两遍？]({{< relref "posts/inference-retry-idempotency/index.md" >}})
+
 - [Decode 少了 23 次主机读回，为什么整段生成没有更快？]({{< relref "posts/mps-decode-host-readback/index.md" >}})
 
 - [同样等了半秒，为什么把推理移到线程池后，健康探针还是慢？]({{< relref "posts/inference-probe-executor-isolation/index.md" >}})

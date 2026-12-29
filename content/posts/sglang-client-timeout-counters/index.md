@@ -135,6 +135,8 @@ def counter_increase(samples):
 
 延伸阅读：[首段很快，为什么第二段仍会等很久]({{< relref "posts/sglang-stream-first-gap/index.md" >}}) · [运行数、排队数和客户端并发如何对齐]({{< relref "posts/sglang-queue-counter-sampling/index.md" >}})。
 
+相关阅读：[客户端超时重试，为什么同一个推理请求会在服务端算两遍？]({{< relref "posts/inference-retry-idempotency/index.md" >}}) 用受控模型请求对照重复执行与去重。
+
 ## 资料来源
 
 1. [SGLang v0.5.20，TokenizerManager 结束请求指标调用](https://github.com/sgl-project/sglang/blob/v0.5.20/python/sglang/srt/managers/tokenizer_manager.py#L3050-L3075)
