@@ -141,6 +141,7 @@ description: "智算手记技术专题索引，涵盖 Kubernetes 与 GPU 部署�
 - [并发越高，为什么大模型总输出吞吐可能增加？]({{< relref "posts/inference-concurrency-output-throughput/index.md" >}})
 - [8 卡 H100 上压测 SGLang，为什么加并发，首 token 反而慢了]({{< relref "posts/sglang-h100-prefill-profiling/index.md" >}})
 - [EvalScope 多轮压测，请求成功率 99.1%，为什么 12% 的会话仍有失败？]({{< relref "posts/evalscope-multiturn-latency-population/index.md" >}})
+- [Prefill 切成 128 Token，为什么 Decode 反而等得更久？]({{< relref "posts/prefill-chunk-decode-gap/index.md" >}})
 - [vLLM 分块 Prefill 已经采样四次，为什么只输出一个 Token？]({{< relref "posts/vllm-chunked-prefill-sampling/index.md" >}})
 - [请求全部成功，停发后却还要等 86 秒]({{< relref "posts/inference-open-loop-drain/index.md" >}})
 - [P99 算出 2.49 秒，但样本上限不到 1.62 秒]({{< relref "posts/vllm-histogram-quantile/index.md" >}})
