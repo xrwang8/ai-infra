@@ -115,3 +115,5 @@ Transformers 4.57.6 的 `_speculative_sampling()` 能看到这个接口的消费
 - [Transformers v4.57.6 的投机采样函数](https://github.com/huggingface/transformers/blob/v4.57.6/src/transformers/generation/utils.py#L3786-L3839)
 - [Transformers 上游 Issue #47932](https://github.com/huggingface/transformers/issues/47932) · [修复 PR #48007](https://github.com/huggingface/transformers/pull/48007/files)
 - [Qwen2.5-0.5B-Instruct 固定权重修订](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/7ae557604adf67be50417f59c2c2f167def9a775)
+
+相关阅读：[Prompt Lookup 把 32 次前向减到 4 次，为什么先核对多出的 Token？]({{< relref "posts/prompt-lookup-verification/index.md" >}})，比较重复文本的贪心核验与长度边界。
